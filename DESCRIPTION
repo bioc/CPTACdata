@@ -23,7 +23,7 @@ License: Artistic-2.0
 URL: https://github.com/waldronlab/CPTACdata
 BugReports: https://github.com/waldronlab/CPTACdata/issues
 biocViews: Software, Proteomics, BiomedicalInformatics, Network
-Depends: R (>= 4.6.0)
+Depends: R (>= 4.7.0)
 Imports:
     BiocBaseUtils,
     httr2,
