@@ -21,6 +21,14 @@
   `colData`. `dry_run = TRUE` reports what would be downloaded.
 - The `cptacCohorts` data set lists the CPTAC cohorts that `getCPTAC()` can
   download, with one row per PDC study.
+- Each experiment's `metadata()` records the PDC study ID, name and version,
+  the data type, the endpoint it was downloaded from, the download time and
+  the CPTACdata version, so results can be traced to the data they came from.
+- Before its first request to the PDC, the package asks you to accept the
+  PDC Data Use Agreement. Set `options(CPTACdata.acceptDUA = TRUE)` to accept
+  it without a prompt, e.g. in scripts. See `?CPTACdata`.
+- The `CPTACdata.pdcURL` option sets the PDC GraphQL endpoint, e.g. to use a
+  mirror or test server. It defaults to `https://pdc.cancer.gov/graphql`.
 - The vignette "Adding CPTAC proteomics to a TCGA MultiAssayExperiment"
   walks through a complete example with an ovarian cancer object.
 - The vignette "Downloading CPTAC cohorts as MultiAssayExperiment objects"
