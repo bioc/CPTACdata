@@ -43,3 +43,11 @@ test_that(".pdcBiospecimenTable() builds a data.frame and caches it", {
     .pdcBiospecimenTable("PDC000173")
     expect_identical(gqlCalls[["bio_PDC000173"]], 1L)
 })
+
+test_that(".pdcURL() defaults to the PDC endpoint and follows the option", {
+    old <- options(CPTACdata.pdcURL = NULL)
+    on.exit(options(old))
+    expect_identical(.pdcURL(), "https://pdc.cancer.gov/graphql")
+    options(CPTACdata.pdcURL = "https://example.org/graphql")
+    expect_identical(.pdcURL(), "https://example.org/graphql")
+})

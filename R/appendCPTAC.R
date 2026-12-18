@@ -400,7 +400,7 @@ appendCPTAC <- function(
             pdc_study_id = row[["pdc_study_id"]],
             pdc_name = row[["pdc_name"]],
             data_type = row[["data_type"]],
-            source = .PDC_URL
+            source = .pdcURL()
         ),
         studyVersion,
         list(

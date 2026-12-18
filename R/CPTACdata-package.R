@@ -21,6 +21,13 @@
 #' package otherwise stops with an error, or in your `.Rprofile` to accept the
 #' terms in every session.
 #'
+#' @section Options:
+#' * `CPTACdata.acceptDUA`: `TRUE` accepts the PDC Data Use Agreement
+#'   without a prompt (see above).
+#' * `CPTACdata.pdcURL`: the PDC GraphQL endpoint. Defaults to
+#'   `"https://pdc.cancer.gov/graphql"`. Change it only to use a mirror or
+#'   test server of the PDC API.
+#'
 #' @section Licence and attribution:
 #' The package code is licensed under the Artistic-2.0 licence (see the
 #' `License` field of `DESCRIPTION`). The PDC data are not covered by that

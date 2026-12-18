@@ -30,6 +30,17 @@ package otherwise stops with an error, or in your \code{.Rprofile} to accept the
 terms in every session.
 }
 
+\section{Options}{
+
+\itemize{
+\item \code{CPTACdata.acceptDUA}: \code{TRUE} accepts the PDC Data Use Agreement
+without a prompt (see above).
+\item \code{CPTACdata.pdcURL}: the PDC GraphQL endpoint. Defaults to
+\code{"https://pdc.cancer.gov/graphql"}. Change it only to use a mirror or
+test server of the PDC API.
+}
+}
+
 \section{Licence and attribution}{
 
 The package code is licensed under the Artistic-2.0 licence (see the
@@ -56,6 +67,7 @@ Authors:
 
 Other contributors:
 \itemize{
+  \item NCI (GrantNo.: U24CA289073) [funder]
   \item Claude Haiku 5.5 \email{noreply@anthropic.com} [contributor]
 }
 

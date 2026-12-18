@@ -93,7 +93,7 @@ matrixLabels <- function(pdc_study_id, data_type) {
         pdc_study_id,
         data_type
     )
-    connection <- httr2::request(.PDC_URL) |>
+    connection <- httr2::request(.pdcURL()) |>
         httr2::req_body_json(list(query = query)) |>
         httr2::req_timeout(600) |>
         httr2::req_retry(

@@ -2,14 +2,18 @@
 # Endpoint: https://pdc.cancer.gov/graphql (POST, no auth). Queries that
 # return study data need `acceptDUA: true`.
 
-.PDC_URL <- "https://pdc.cancer.gov/graphql"
+# The endpoint can be changed with options(CPTACdata.pdcURL = ...), e.g. to
+# point to a mirror or a test server.
+.pdcURL <- function() {
+    getOption("CPTACdata.pdcURL", "https://pdc.cancer.gov/graphql")
+}
 
 # HTTP statuses retried as temporary server or gateway failures.
 .PDC_TRANSIENT_STATUS <- c(429L, 500L, 502L, 503L, 504L)
 
 .pdcGQL <- function(query, timeout = 120) {
     .checkDataUse()
-    response <- httr2::request(.PDC_URL) |>
+    response <- httr2::request(.pdcURL()) |>
         httr2::req_body_json(list(query = query)) |>
         httr2::req_timeout(timeout) |>
         httr2::req_retry(
