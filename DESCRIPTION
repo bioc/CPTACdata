@@ -5,7 +5,8 @@ Authors@R: c(
     person("Marcel", "Ramos", , "marcel.ramos@sph.cuny.edu", c("aut", "cre"),
         c(ORCID = "0000-0002-3242-0582")),
     person("NCI", role = "fnd", comment = c(GrantNo. = "U24CA289073")),
-    person("Claude", "Haiku 5.5", , "noreply@anthropic.com", role = "ctb")
+    person("Claude", "Haiku 5.5", , "noreply@anthropic.com", role = "ctb"),
+    person("Claude", "Opus 5.5", , "noreply@anthropic.com", role = "ctb")
     )
 Description: Integrates proteomic data from the Clinical Proteomic
     Tumor Analysis Consortium (CPTAC) into existing MultiAssayExperiment
